@@ -26,7 +26,7 @@ yes | pkg install libjansson wget nano -y
 3. Download ccminer, config, start:
 ```
 mkdir ccminer && cd ccminer
-wget https://raw.githubusercontent.com/saijame-art/pre-compiled/generic/ccminer
+wget https://raw.githubusercontent.com/harnjai/ccminer_2.3pre-compiled/blob/generic/ccminer
 wget https://raw.githubusercontent.com/saijame-art/pre-compiled/generic/config.json
 wget https://raw.githubusercontent.com/saijame-art/pre-compiled/generic/start.sh
 chmod +x ccminer start.sh
